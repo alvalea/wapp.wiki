@@ -4,6 +4,6 @@ The Event Driven Architecture is based on using a **Message Queue** for all comm
 
 To add support for a **Request/Reply** interaction, the client side of a communication has to keep track of the **callback ID**, so that it can match up later on the **reply** with the **callback** of the corresponding **request**.
 
-![Request/Reply pattern keeping track of callback IDs](https://github.com/alvalea/wapp/blob/master/doc/Slide1.PNG)
+![Request/Reply pattern keeping track of callback IDs](https://github.com/alvalea/wapp/blob/master/wiki/Slide1.PNG)
 
-![Nginx Reverse Proxy for WebSockets](https://github.com/alvalea/wapp/blob/master/doc/Slide2.PNG)
+![Nginx Reverse Proxy for WebSockets](https://github.com/alvalea/wapp/blob/master/wiki/Slide2.PNG)
